@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="center">
+        <h2>Login Form</h2>
+        <form method="post">
+            <input type="text" name="nm" placeholder="Enter name" required>
+            <br><br>
+            <button type="submit">Submit</button>
+        </form>
+        <h3>Daftar Nama Tersimpan:</h3>
+        <ul>
+            {% for user in users %}
+            <li>{{ user['name'] }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</body>
+</html>
